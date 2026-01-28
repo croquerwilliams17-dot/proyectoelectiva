@@ -1,0 +1,214 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Oswald", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: weight;
+    font-style: normal;
+}
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-image: url('fondo_registro.png');
+    background-size: auto;
+}
+.contenedorDelFormulario{
+    display: flex;
+    border-radius: 20px;
+    width: 100%;
+    max-width: 700px;
+    min-width: 320px;
+    box-shadow: 0 5px 7px rgba(0, 0, 0, .1);
+    height: auto;
+    margin: 10px;
+    transition: all 1s ease;
+}
+.bienvenida{
+    width: 50%;
+    display: flex;
+    align-items: center;
+    text-align: center;
+    background-color: #007BFF;
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+}
+.mensajeBienvenida{
+    width: 100%;
+    padding: 0 30px;
+}
+.mensajeBienvenida h2{
+    font-size: 2.5rem;
+    color: black;
+}
+.mensajeBienvenida p{
+    margin: 15px 0;
+    color: black;
+}
+.mensajeBienvenida input{
+    background-color: transparent;
+    outline: none;
+    border: solid 2px black;
+    border-radius: 10px;
+    padding: 5px 10px;
+    cursor: pointer;
+    transition: background-color .3s ease;
+    margin: 10px;
+}
+.mensajeBienvenida input:hover{
+    background-color: white;
+    border: none;
+    color: black;
+}
+.informacionRegistro{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60%;
+    text-align: center;
+    background-color: white;
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+.formularioDeRegistro{
+    padding: 0 30px;
+}
+.formularioDeRegistro h2{
+    color: black;
+    font-size: 2rem;
+}
+.formularioDeRegistro p{
+    color:#555;
+}
+.iconos{
+    margin: 1rem auto;
+}
+/*.iconos i{
+    border-radius: 20%;
+    padding: 15px;
+    margin: 0 10px;
+    color: #000000;
+    border: solid thin #007BFF;
+    transition: backgroud-color 0.3s ease;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.63);
+}
+.iconos i:hover {
+    background-color: #007BFF;
+    color: rgb(255, 255, 255);
+}*/
+.iconos .google-btn{
+    border-radius: 20%;
+    padding: 15px;
+    margin: 0 10px;
+    color: #000000;
+    border: solid thin #007BFF;
+    transition: backgroud-color 0.3s ease;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.63);
+    cursor: pointer;
+}
+.iconos .google-btn:hover{
+    background-color: #007BFF;
+    color: rgb(255, 255, 255);
+}
+
+.form{
+    margin: 30px 0 0 0;
+}
+.form label{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+    border-radius: 20px;
+    padding: 0 10px;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.63);
+}
+.form label input{
+    width: 100%;
+    padding: 10px;
+    background-color: #fff;
+    border: none;
+    outline: none;
+    border-radius: 20px;
+}
+.form input[type="submit"]{
+    background-color: #007BFF;
+    color: white;
+    border-radius: 20px;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    margin: 10px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.63);
+}
+.hide{
+    position: absolute;
+    transform: translateY(-200%);
+}
+
+.fa-google {
+    
+    position: relative;
+    z-index: 999;
+}
+
+/*Alertas personalizadas*/
+.form div .alerta{
+    width: 290px;
+    text-align: left;
+    border-radius: 7px;
+    margin-bottom: 10px;
+    font-size: .8rem;
+}
+.form > .alerta-error,
+.form > .alerta-exito{
+    display: none;
+}
+.form .alertaError{
+    display: block;
+    background-color: red;
+    padding: .5rem 1rem;
+    margin-top: 10px;
+    font-weight: 500;
+    font-size: .8rem;
+    margin-bottom: 10px;
+}
+.form .alertaExito{
+    display: block;
+    background-color: green;
+    padding: .5rem 1rem;
+    margin-top: 10px;
+    font-weight: 500;
+    font-size: .8rem;
+    margin-bottom: 10px;
+}
+
+/*Responsive*/
+@media (max-width: 768px) {
+  .contenedorDelFormulario {
+    flex-direction: column;
+    height: auto;
+  }
+  .bienvenida{
+    width: 100%;
+    border-radius: 0;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    border-bottom-left-radius: 0px;
+
+}
+.informacionRegistro {
+    width: 100%;
+    border-radius: 0;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    border-top-left-radius: 0px;
+    border-top-right-radius: 0px;
+  }
+  .formularioDeRegistro {
+    padding: 0 20px;
+  }
+}

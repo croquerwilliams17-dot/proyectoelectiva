@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro Y Logeo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Rubik:ital,wght@0,300..900;1,300..900&family=Share+Tech&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    
+    
+    <link rel="stylesheet" href="formulario.css">
+</head>
+<body>
+<!--Formulario de Registro-->
+    <div class="contenedorDelFormulario register" id="contenedorDelFormulario">
+        <div class="bienvenida" id="bienvenida">
+            <div class="mensajeBienvenida" id="mensajeBienvenida">
+                <h1>Bienvenido</h1>
+                <p>Inicia sesión para acceder a los asuntos o eventos de tu calendario</p>
+                <input type="button" value="Iniciar Sesión" id="sign-in">
+            </div>    
+        </div>
+        <div class="informacionRegistro" id="informacionRegistro">
+            <div class="formularioDeRegistro" id="formularioDeRegistro">
+                <h2>Crear Cuenta</h2>
+                <div class="iconos" id="iconos">
+                    <button type="button" class="google-btn"><i class=" fa-brands fa-google"></i> Google</button>
+                </div>
+                <p>O ingresa los siguientes datos</p>
+                <form class="form form-register" novalidate>
+                    <div>
+                        <label>
+                            <i class="fa-solid fa-user"></i> 
+                            <input type="text" name="nombreUsuario" id="nombreUsuario_Registro" placeholder="Nombre y Apellido... ">
+                        </label>  
+                    </div>
+                    <div>
+                        <label>
+                            <i class="fa-solid fa-envelope"></i>
+                            <input type="email" name="correoUsuario" id="correo_electronico" placeholder="Correo Electrónico... ">
+                        </label>
+                    </div>
+                    <div>
+                        <label>
+                            <i class="fa-solid fa-lock"></i>
+                            <input type="password" name="contraseñaUsuario" id="contraseña" placeholder="Contraseña... " >
+                        </label>
+                    </div>
+                    <input type="submit" value="Registrarse">
+                    <div class="alerta-error">Es obligatorio llenar los campos</div>
+                    <div class="alerta-exito">Registro exitoso</div>
+                </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+<!--Formulario de Logueo-->
+<div class="contenedorDelFormulario login hide" id="contenedorDelFormulario">
+        <div class="bienvenida" id="bienvenida">
+            <div class="mensajeBienvenida" id="mensajeBienvenida">
+                <h1>Bienvenido de Nuevo</h1>
+                <p>Registrate para que pueda agendar tus asuntos o eventos en el calendario</p>
+                <input type="button" value="Registrate" id="sign-up">
+            </div>    
+        </div>
+        <div class="informacionRegistro" id="informacionRegistro">
+            <div class="formularioDeRegistro" id="formularioDeRegistro">
+                <h2>Inicia Sesión</h2>
+                <div class="iconos" id="iconos">
+                    <button type="button" class="google-btn"><i class=" fa-brands fa-google"></i> Google</button>
+                </div>
+                <p>O inicia con tus datos</p>
+                <form class="form form-login" novalidate>
+                    <div>
+                        <label>
+                            <i class="fa-solid fa-envelope"></i>
+                            <input type="email" name="correoUsuario" id="correo_electronico" placeholder="Correo Electrónico... ">
+                        </label>
+                    </div>
+                    <div>
+                        <label>
+                            <i class="fa-solid fa-lock"></i>
+                            <input type="password" name="contraseñaUsuario" id="contraseña" placeholder="Contraseña... ">
+                        </label>
+                    </div>
+                    <input type="submit" value="Iniciar Sesion">
+                    <div class="alerta-error">Es obligatorio llenar los campos</div>
+                    <div class="alerta-exito">Iniciaste Sesión con exito</div>
+                </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="js/formulario.js"></script>
+    <script type="module" src="js/register.js"></script>
+    <script type="module" src="js/login.js"></script>
+</body>
+</html>
